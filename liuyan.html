@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>给我留言 | 沐光沙画工作室</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.lug.ustc.edu.cn/css2?family=Inter:opsz,wght@14..32,300;400;500;600&family=Cormorant+Garamond&display=swap" rel="stylesheet">
+    <style>
+        /* 让 Tally 容器与网站风格融合 */
+        .tally-container {
+            width: 100%;
+            min-height: 650px;
+            border-radius: 28px;
+            background: rgba(255, 252, 245, 0.6);
+            backdrop-filter: blur(4px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            margin-bottom: 1.5rem;
+        }
+        .info-box {
+            background: #fef7e0;
+            border-left: 4px solid #e6b422;
+            padding: 0.8rem 1.2rem;
+            border-radius: 20px;
+            margin: 1.5rem 0;
+            font-size: 0.85rem;
+            color: #9b6f0b;
+        }
+    </style>
+</head>
+<body>
+<canvas id="sandCanvas"></canvas>
+<div class="sparkle-container" id="sparkleContainer"></div>
+
+<div class="main-wrapper">
+    <div class="page-sub">
+        <a href="index.html" class="back-home">← 返回首页</a>
+        <h1 class="sub-detail-title">📝 给我留言</h1>
+        <p style="color:#876e48; margin-bottom:1rem;">如果您有沙画演出、定制或合作需求，欢迎填写下表，我们会尽快与您联系。</p>
+
+        <div class="info-box">
+            💡 您的留言将直接发送给工作室管理员，不会在页面公开显示。提交后会弹出成功提示并返回首页。
+        </div>
+
+        <!-- Tally 容器（JS SDK 会在此加载表单） -->
+        <div id="tally-form" class="tally-container"></div>
+
+        <div class="note" style="font-size:0.7rem; color:#b3916a; margin-top:1.5rem; text-align:center;">
+            ※ 您的信息仅用于沟通，我们承诺保护隐私。
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+    // 使用 Tally 的 JavaScript SDK
+    (function() {
+        // 如果没有引入 Tally 的 JS，动态加载
+        if (!window.Tally) {
+            var script = document.createElement('script');
+            script.src = 'https://tally.so/widgets/embed.js';
+            script.async = true;
+            script.onload = loadForm;
+            document.head.appendChild(script);
+        } else {
+            loadForm();
+        }
+
+        function loadForm() {
+            window.Tally?.loadForm({
+                formId: '81jAJY',       // 您的表单 ID（从链接中获取）
+                container: '#tally-form',
+                hideTitle: true,
+                transparentBackground: true,
+                onSubmitted: function() {
+                    // 弹出成功消息
+                    alert('✨ 留言提交成功！感谢您的留言，我们会尽快处理。');
+                    // 跳回主页
+                    window.location.href = '/';
+                }
+            });
+        }
+    })();
+</script>
+</body>
+</html>

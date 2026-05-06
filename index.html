@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>沐光沙画工作室 | 指尖流沙 · 光影筑梦</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.lug.ustc.edu.cn/css2?family=Inter:opsz,wght@14..32,300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<canvas id="sandCanvas"></canvas>
+<div class="sparkle-container" id="sparkleContainer"></div>
+
+<div class="main-wrapper">
+    <!-- Hero 区域 -->
+    <div class="hero">
+        <h1 class="studio-name">
+            <span class="logo-icon">🎨🏜️</span>
+            沐光沙画工作室
+        </h1>
+    </div>
+
+    <!-- 全宽视频背景 -->
+    <div class="hero-video">
+        <video autoplay muted loop playsinline poster="https://picsum.photos/id/104/1920/600">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            您的浏览器不支持视频标签。
+        </video>
+        <div class="hero-video-text">
+            <div class="video-subhead">MUGUANG SAND ART STUDIO</div>
+            <div class="video-tagline">以沙为墨 · 以指为笔 · 绘流动光影</div>
+        </div>
+    </div>
+
+    <!-- 核心业务卡片 -->
+    <div class="services">
+        <a href="sha-hua-biao-yan.html" class="service-card">
+            <div class="service-icon">✨🎭</div>
+            <div class="service-title">沙画表演</div>
+            <div class="service-desc">婚礼 · 年会 · 品牌庆典<br>现场沙画叙事，光影交融</div>
+        </a>
+        <a href="sha-hua-hui-hua.html" class="service-card">
+            <div class="service-icon">🖌️🏜️</div>
+            <div class="service-title">沙画绘画</div>
+            <div class="service-desc">定制沙画瓶 · 固彩沙画 · 装饰画<br>将时光凝固成永恒画作</div>
+        </a>
+        <a href="sha-hua-shi-pin.html" class="service-card">
+            <div class="service-icon">🎬📹</div>
+            <div class="service-title">沙画视频制作</div>
+            <div class="service-desc">企业宣传片 · 个人故事 · MV<br>创造独树一帜的视觉叙事</div>
+        </a>
+    </div>
+
+    <!-- 沙画艺术灵感栏目 -->
+    <div class="flower-gallery">
+        <h2 class="gallery-title">🎨 沙画艺术灵感 · 作品欣赏 🎨</h2>
+        <div class="flower-grid">
+            <a href="sha-hua-zuo-pin-1.html" class="flower-card">
+                <img src="https://picsum.photos/id/104/300/200" alt="沙画作品1">
+                <p>《流年》</p>
+            </a>
+            <a href="sha-hua-zuo-pin-2.html" class="flower-card">
+                <img src="https://picsum.photos/id/29/300/200" alt="沙画作品2">
+                <p>《时光彼岸》</p>
+            </a>
+            <a href="sha-hua-zuo-pin-3.html" class="flower-card">
+                <img src="https://picsum.photos/id/96/300/200" alt="沙画作品3">
+                <p>《山河故人》</p>
+            </a>
+            <a href="sha-hua-zuo-pin-4.html" class="flower-card">
+                <img src="https://picsum.photos/id/15/300/200" alt="沙画作品4">
+                <p>《晨曦》</p>
+            </a>
+        </div>
+    </div>
+
+    <!-- 视频展示栏目 -->
+    <div class="video-gallery">
+        <h2 class="gallery-title">🎥 沙画影像 · 动态艺术 🎥</h2>
+        <div class="flower-grid">
+            <a href="video-1.html" class="flower-card video-card">
+                <div class="video-thumb">
+                    <img src="https://picsum.photos/id/20/300/200" alt="视频封面1">
+                    <div class="play-icon">▶</div>
+                </div>
+                <p>沐光沙画 · 婚礼篇</p>
+            </a>
+            <a href="video-2.html" class="flower-card video-card">
+                <div class="video-thumb">
+                    <img src="https://picsum.photos/id/42/300/200" alt="视频封面2">
+                    <div class="play-icon">▶</div>
+                </div>
+                <p>沐光沙画 · 品牌故事</p>
+            </a>
+            <a href="video-3.html" class="flower-card video-card">
+                <div class="video-thumb">
+                    <img src="https://picsum.photos/id/66/300/200" alt="视频封面3">
+                    <div class="play-icon">▶</div>
+                </div>
+                <p>沐光沙画 · 年会集锦</p>
+            </a>
+            <a href="video-4.html" class="flower-card video-card">
+                <div class="video-thumb">
+                    <img src="https://picsum.photos/id/88/300/200" alt="视频封面4">
+                    <div class="play-icon">▶</div>
+                </div>
+                <p>沐光沙画 · 儿童教育</p>
+            </a>
+        </div>
+    </div>
+
+    <!-- 联系方式区域 -->
+    <div class="contact-area">
+        <div class="contact-info">
+            <div class="contact-label">📞 艺术咨询 · 演出预约</div>
+            <div class="phone-number">188 2692 0928</div>
+            <div class="contact-note">（微信同号 · 24小时艺术灵感在线）</div>
+        </div>
+        <div class="tour-locations">
+            <div class="tour-label">✨ 巡演城市 ✨</div>
+            <div class="city-list">
+                <span class="city">广州</span>
+                <span class="city">深圳</span>
+                <span class="city">珠海</span>
+                <span class="city-etc">等</span>
+            </div>
+            <div class="more-city-tip">📍 更多城市请直接电话联系</div>
+        </div>
+    </div>
+
+    <!-- ========== 新增友情链接区域 ========== -->
+    <div class="friend-links">
+        <div class="friend-links-left">
+            <a href="#">官方网站</a>
+            <a href="#">新浪微博</a>
+            <a href="#">微信公众号</a>
+            <a href="#">知乎专栏</a>
+        </div>
+        <div class="friend-links-right">
+            <a href="liuyan.html">📝 给我留言</a>
+        </div>
+    </div>
+
+    <!-- 底部：版权 + 运行天数 + 统计 -->
+    <div class="footer-new">
+        <div class="copyright">© 2025 沐光沙画工作室 | 指尖流沙，定格时光之美</div>
+        <div class="runtime" id="runDays"></div>
+    </div>
+    <div class="stat-footer">
+        <script language="JavaScript" src="https://free.3v.do/count.asp?id=rzf20"></script>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+    // 计算从2026年1月1日至今的运行天数
+    function updateRunDays() {
+        const startDate = new Date(2026, 0, 1); // 2026年1月1日
+        const today = new Date();
+        const diffTime = today - startDate;
+        const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+        const runSpan = document.getElementById('runDays');
+        if (runSpan) {
+            if (diffDays >= 0) {
+                runSpan.innerHTML = `✨ 已运行 ${diffDays} 天 ✨`;
+            } else {
+                runSpan.innerHTML = `✨ 即将启航 ✨`;
+            }
+        }
+    }
+    updateRunDays();
+</script>
+</body>
+</html>
